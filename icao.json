@@ -2350727,7 +2350727,31 @@
         "local_code": "",
         "home_link": "",
         "wikipedia_link": "https://en.wikipedia.org/wiki/Atauro_Island#Geography",
-        "keywords": "Atauro"
+        "keywords": "Atauro",
+        "runways": [
+            {
+                "id": "613682",
+                "airport_ref": "35136",
+                "airport_ident": "WPAT",
+                "length_ft": "2300",
+                "width_ft": "95",
+                "surface": "gravel",
+                "lighted": "0",
+                "closed": "0",
+                "le_ident": "01",
+                "le_latitude_deg": "",
+                "le_longitude_deg": "",
+                "le_elevation_ft": "20",
+                "le_heading_degT": "",
+                "le_displaced_threshold_ft": "50",
+                "he_ident": "19",
+                "he_latitude_deg": "",
+                "he_longitude_deg": "",
+                "he_elevation_ft": "20",
+                "he_heading_degT": "",
+                "he_displaced_threshold_ft": ""
+            }
+        ]
     },
     "WPDB": {
         "id": "26880",
@@ -2350758,13 +2350782,13 @@
                 "surface": "ASP",
                 "lighted": "1",
                 "closed": "0",
-                "le_ident": "16",
+                "le_ident": "17",
                 "le_latitude_deg": "-9.29866",
                 "le_longitude_deg": "125.286003",
                 "le_elevation_ft": "96",
                 "le_heading_degT": "167",
                 "le_displaced_threshold_ft": "500",
-                "he_ident": "34",
+                "he_ident": "35",
                 "he_latitude_deg": "-9.30796",
                 "he_longitude_deg": "125.288002",
                 "he_elevation_ft": "53",
@@ -2350907,7 +2350931,7 @@
                 "airport_ident": "WPFL",
                 "length_ft": "1969",
                 "width_ft": "39",
-                "surface": "",
+                "surface": "gravel, grass",
                 "lighted": "0",
                 "closed": "0",
                 "le_ident": "02",
@@ -2350943,7 +2350967,31 @@
         "local_code": "",
         "home_link": "",
         "wikipedia_link": "https://en.wikipedia.org/wiki/Maliana_Airport",
-        "keywords": "Maliana"
+        "keywords": "Maliana",
+        "runways": [
+            {
+                "id": "613681",
+                "airport_ref": "35137",
+                "airport_ident": "WPMN",
+                "length_ft": "2850",
+                "width_ft": "65",
+                "surface": "gravel, grass",
+                "lighted": "0",
+                "closed": "0",
+                "le_ident": "11",
+                "le_latitude_deg": "",
+                "le_longitude_deg": "",
+                "le_elevation_ft": "700",
+                "le_heading_degT": "",
+                "le_displaced_threshold_ft": "",
+                "he_ident": "29",
+                "he_latitude_deg": "",
+                "he_longitude_deg": "",
+                "he_elevation_ft": "700",
+                "he_heading_degT": "",
+                "he_displaced_threshold_ft": ""
+            }
+        ]
     },
     "WPOC": {
         "id": "35138",
@@ -2350977,13 +2351025,13 @@
                 "le_ident": "09",
                 "le_latitude_deg": "",
                 "le_longitude_deg": "",
-                "le_elevation_ft": "",
+                "le_elevation_ft": "14",
                 "le_heading_degT": "",
                 "le_displaced_threshold_ft": "",
                 "he_ident": "27",
                 "he_latitude_deg": "",
                 "he_longitude_deg": "",
-                "he_elevation_ft": "",
+                "he_elevation_ft": "14",
                 "he_heading_degT": "",
                 "he_displaced_threshold_ft": ""
             }
